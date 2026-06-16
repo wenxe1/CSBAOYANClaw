@@ -1,0 +1,50 @@
+# secrets
+.env
+*.env
+.env.*
+!.env.example
+
+# database and runtime data
+*.db
+*.sqlite
+*.sqlite3
+data/
+app/data/
+
+# logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node / OpenClaw runtime
+node_modules/
+.openclaw/
+openclaw/runtime/
+openclaw/config/
+openclaw/data/
+
+# NapCat sensitive runtime files at repository root
+/napcat/
+/NapCat/
+/QQ/
+*.token
+*.session
+*.cookie
+
+# Generated reports, keep only demo report
+reports/*.md
+!reports/2026-06-01_demo_report.md
+
+# Backup files
+*.bak*
+*.backup*
+*.old
+
+# system
+.DS_Store
+Thumbs.db
